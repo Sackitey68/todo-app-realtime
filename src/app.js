@@ -84,7 +84,7 @@ app.get('/', (req, res) => {
 app.use('/api/auth', require('./routes/authRoutes'));
 
 // Task routes (CRUD operations)
-// app.use('/api/tasks', require('./routes/taskRoutes'));
+app.use('/api/tasks', require('./routes/taskRoutes'));
 
 // Notification routes
 // app.use('/api/notifications', require('./routes/notificationRoutes'));
